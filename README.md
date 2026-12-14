@@ -143,3 +143,8 @@ For a full eval suite on a single GPU (We already provide the outputs/results fr
 ```bash
 bash eval_runs.sh
 ```
+
+## License
+
+This project is licensed under the Apache License 2.0.
+See the [LICENSE](LICENSE) file for details.
