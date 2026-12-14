@@ -1,4 +1,5 @@
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 This repository contains the official code for the paper:
 
 > **RL-ARC: Calibrating Large Reasoning Models via Reasoning-guided Uncertainty**  
