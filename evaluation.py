@@ -14,6 +14,9 @@ import numpy as np
 
 
 def main(global_args,local_configs):
+    if global_args.log_path:
+        os.makedirs(global_args.log_path, exist_ok=True)
+
     try: 
         dataset = datasets.load_from_disk("./"+global_args.dataset_name)
     except:
@@ -428,10 +431,8 @@ def main(global_args,local_configs):
         except:
             pass
 
-    if global_args.log_path is not None:
-        if not os.path.exists(global_args.log_path):
-            os.makedirs(global_args.log_path)
-        with open(global_args.log_path+"/metrics.json", "w") as f:
+    if global_args.log_path:
+        with open(os.path.join(global_args.log_path, "metrics.json"), "w") as f:
             json.dump(all_metrics, f, indent=4)
     
     # final_dataset.push_to_hub(global_args.store_name, private=True)
