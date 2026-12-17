@@ -14,9 +14,9 @@ We are currently refining and organizing the codebase, and will release the clea
 ---
 
 ## News
-🎉 RL-ARC has been selected for ORAL presentation at AACL-IJCNLP 2026!
+🎉 The paper has been selected for ORAL presentation at AACL-IJCNLP 2026!
 
-🎉 RL-ARC has been accepted to AACL-IJCNLP 2026 (Main)!
+🎉 The paper has been accepted to AACL-IJCNLP 2026 (Main)!
 
 ---
 
