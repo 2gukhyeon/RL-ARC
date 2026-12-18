@@ -91,10 +91,12 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 accelerate launch --num_processes 4 --config_file d
 
 ## 📊 Inference
 
-To run inference with our trained model on a single GPU:
+To run inference with our trained model on a single GPU, explicitly specify the desired method using the `--method` argument.
+
+For example, to run inference with the RL-ARC model trained on HotpotQA:
 
 ```bash
-CUDA_VISIBLE_DEVICES=0 inference_example.py
+CUDA_VISIBLE_DEVICES=0 python inference_example.py --method rlar_hotpot
 ```
 
 ### 🧪 Evaluation
