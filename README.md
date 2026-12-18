@@ -35,6 +35,7 @@ We are currently refining and organizing the codebase, and will release the clea
   
 ```bash
 git clone https://github.com/2gukhyeon/RL-ARC.git
+cd RL-ARC
 pip install -r requirement.txt
 ```
 #### 2. xx.40 server (ours)
@@ -42,14 +43,15 @@ pip install -r requirement.txt
   
   ```bash
   git clone https://github.com/2gukhyeon/RL-ARC.git
+  cd RL-ARC
   conda create -n calibration python=3.10
   conda activate calibration
   pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121
   pip install -U pip setuptools wheel
   pip install ninja packaging
   conda install -c nvidia cuda-toolkit=12.1
-  pip install -r requirement.txt (not including flash-attention)
-  pip install flash-attn --no-build-isolation
+  pip install -r <(grep -v '^flash-attn==' requirement.txt)
+  pip install flash-attn==2.7.4.post1 --no-build-isolation
   ```  
 
 ### TRL Installation 
